@@ -45,11 +45,16 @@ made that way, which is why they say "Not a real signal".
 
 ## Install
 
-There are no ready-made downloads yet, so you build the program yourself:
+Download the file for your computer from [Releases](https://github.com/okiedocus/fosc21c1/releases) and unpack it:
 
-1. Install [Rust](https://rustup.rs), version 1.92 or newer.
-2. Download this repository and open a terminal in its folder.
-3. Run `cargo run --release`. The first time takes a few minutes.
+| Computer | File |
+|---|---|
+| Windows 10 or 11 | `windows-x64.zip` |
+| Linux on a PC | `linux-x64.tar.gz` |
+| Raspberry Pi with a 64-bit system | `linux-arm64.tar.gz` |
+
+Then start `fosc21c1`. Windows can warn that it does not know the program, because it is not signed: choose
+**More info** and **Run anyway**.
 
 **Linux:** allow access to the oscilloscope once, then plug it in again. Your user must be in the group `plugdev`:
 
@@ -63,6 +68,9 @@ A system with a desktop has everything else the program needs. On a bare Debian,
 
 Differences on Linux: the mask test cannot beep, and the computer is not kept awake during long recordings, so turn
 off its sleep mode yourself.
+
+**Build it yourself:** install [Rust](https://rustup.rs), version 1.92 or newer, download this repository and run
+`cargo run --release` in its folder. The first time takes a few minutes.
 
 ## Use
 
