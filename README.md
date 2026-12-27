@@ -98,8 +98,8 @@ Did it work on your system, or not? Please open an issue.
 
 ## For developers
 
-The USB protocol, as far as it is known, is in [src/protocol.rs](src/protocol.rs). `cargo test` runs the tests; no
-oscilloscope is needed. The program for the ESP32 is in [tools/esp32-signal](tools/esp32-signal).
+The USB protocol, as far as it is known, is described in [docs/PROTOCOL.md](docs/PROTOCOL.md). `cargo test` runs the
+tests; no oscilloscope is needed. The program for the ESP32 is in [tools/esp32-signal](tools/esp32-signal).
 
 ## License
 
