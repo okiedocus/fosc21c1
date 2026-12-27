@@ -1,0 +1,11 @@
+Libraries and fonts in this program, with their licenses. The program itself is under the GPL, see LICENSE.
+{{#each licenses}}
+
+================================================================================
+{{{name}}} ({{{id}}}), used by:
+{{#each used_by}}
+  {{{crate.name}}} {{{crate.version}}}  {{{crate.repository}}}
+{{/each}}
+
+{{{text}}}
+{{/each}}

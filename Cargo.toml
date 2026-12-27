@@ -5,6 +5,7 @@ edition = "2024"
 rust-version = "1.92"
 description = "Okiedocus Fosc21C1 Oscilloscope: software for the FocusOscillograph Fosc21C1 USB oscilloscope"
 license = "GPL-3.0-or-later"
+publish = false # not on crates.io
 
 [dependencies]
 eframe = { version = "0.34", default-features = false, features = ["default_fonts", "glow", "persistence", "x11", "wayland"] }
