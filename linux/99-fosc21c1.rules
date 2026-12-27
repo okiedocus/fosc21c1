@@ -1,0 +1,4 @@
+# Lets members of "plugdev" use the Fosc21C1 oscilloscope without root.
+#   sudo cp linux/99-fosc21c1.rules /etc/udev/rules.d/
+#   sudo udevadm control --reload && sudo udevadm trigger
+SUBSYSTEM=="block", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="572a", GROUP="plugdev", MODE="0660"

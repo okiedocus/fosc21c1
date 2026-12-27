@@ -1,0 +1,18 @@
+[package]
+name = "esp32-signal"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Not part of the oscilloscope app: other target, other toolchain.
+[workspace]
+
+[dependencies]
+esp-hal = { version = "~1.2.3", features = ["esp32", "unstable"] }
+esp-bootloader-esp-idf = { version = "0.6.0", features = ["esp32"] }
+
+[profile.dev]
+opt-level = "s"
+
+[profile.release]
+opt-level = "s"
