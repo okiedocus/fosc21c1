@@ -89,7 +89,11 @@ Files are saved in the folder `Fosc21C1` in your home folder. The keyboard short
 - **Windows 11** with one Fosc21C1 (USB ID `0483:572A`). Zero levels were measured on that one device, so yours can be
   slightly off.
 - **Linux:** Debian 13 in WSL on a PC, with the same oscilloscope: reading, all settings and reconnecting work.
-- **Not tested yet:** Raspberry Pi, and the Bode plot on a real circuit.
+- **Raspberry Pi 500** with the 64-bit Raspberry Pi OS (Debian 13), built on the Pi itself, with one Fosc21C1:
+  reading and all settings work. In the first of two runs, one time setting gave a wrong number of samples; in the second
+  everything was right. A 10 kHz square wave of 3.3 V was measured from 10 µs to 0.5 ms per division: the frequency was
+  at most 0.11 % off, and the duty cycle at most 0.07 percentage points.
+- **Not tested yet:** the Bode plot on a real circuit.
 - **Not supported:** the WiFi connection, and older Fosc21 models with a serial chip.
 
 The program only writes the settings of the oscilloscope (time and volts per division), never its firmware.
